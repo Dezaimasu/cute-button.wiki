@@ -1,7 +1,7 @@
 ### For those who still want to use this extension while Google is too busy doing nothing.
 
 1. Download the source code (_Source code (zip)_) from [Releases](https://github.com/Dezaimasu/cute-button/releases/latest) page. Minimum extension version that will run with the latest version of Chrome is 0.8.5
-2. Extract the content anywhere. 
+2. Extract the content somewhere where it won't be deleted. 
 3. Open the extracted folder _cute-button-x.x.x_, delete the file _manifest.json_, then rename the _manifest.chrome.json_ file to _manifest.json_
 4. In Chrome, open extension page by typing _chrome://extensions_ in the url bar, or click 3 dots -> Extensions -> Manage Extensions.
 5. In top right corner turn on the "Developer mode" toggle.
